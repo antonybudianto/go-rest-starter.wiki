@@ -1,5 +1,0 @@
-```json
-{
-  "go.installDependenciesWhenBuilding": false
-}
-```
